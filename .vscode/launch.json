@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+
+    {
+      "type": "java",
+      "name": "TaskManagerApplication",
+      "request": "launch",
+      "mainClass": "com.example.task.manager.TaskManagerApplication",
+      "projectName": "task-manager",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}

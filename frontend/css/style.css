@@ -1,0 +1,454 @@
+:root {
+    --sidebar: #0F172A;
+    --primary: #2563EB;
+    --background: #EEF2F7;
+    --card: #FFFFFF;
+    --text: #0F172A;
+    --muted: #64748B;
+    --border: #E2E8F0;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: var(--sidebar);
+    padding-top: 25px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 14px 24px;
+    color: #CBD5E1;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #1E293B;
+    color: white;
+}
+
+/* Main Content */
+
+.main {
+    margin-left: 240px;
+    padding: 30px;
+}
+
+/* Topbar */
+
+.topbar {
+    background: var(--sidebar);
+    color: white;
+    border-radius: 14px;
+    padding: 22px 25px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Cards */
+
+.dashboard-card,
+.card-box,
+.page-card,
+.section-card,
+.project-card,
+.member-card,
+.team-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+/* Buttons */
+
+.btn-primary,
+.btn-login,
+.btn-signup {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+    border-radius: 9px;
+}
+
+.btn-primary:hover,
+.btn-login:hover,
+.btn-signup:hover {
+    background: #1D4ED8;
+    border-color: #1D4ED8;
+}
+
+/* Forms */
+
+.form-control,
+.form-select {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Tables */
+
+.table {
+    background: white;
+}
+
+.table thead {
+    background: #F1F5F9;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+.topbar h3 {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.topbar p {
+    color: #CBD5E1;
+}
+
+.dashboard-card,
+.card-box {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.card-box h2 {
+    color: #0F172A;
+    font-weight: 700;
+}
+
+.card-box p {
+    color: #64748B;
+    margin-bottom: 0;
+}
+/* Admin Topbar */
+
+.topbar {
+    background: #0F172A;
+    color: #FFFFFF;
+    padding: 20px 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+/* Notification Button */
+
+.notification-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #FFFFFF;
+    color: #0F172A;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 15px;
+    font-weight: 500;
+}
+
+.notification-btn:hover {
+    background: #F1F5F9;
+}
+
+/* Notification Count */
+
+.notification-count {
+    background: #E2E8F0;
+    color: #0F172A;
+    padding: 3px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Admin Profile */
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+.admin-avatar {
+    width: 34px;
+    height: 34px;
+    background: #2563EB;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+
+/* Topbar Text */
+
+.topbar h3 {
+    color: #FFFFFF;
+}
+
+.topbar p {
+    color: #CBD5E1;
+}
+/* Page Background */
+
+body {
+    background: #EEF2F7;
+}
+
+/* Main Content */
+
+.main {
+    padding: 32px;
+}
+
+/* Cards */
+
+.dashboard-card,
+.card-box,
+.page-card,
+.section-card,
+.project-card,
+.member-card,
+.team-card,
+.content-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE3EC;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    transition: box-shadow 0.2s ease;
+}
+
+/* Card Hover */
+
+.dashboard-card:hover,
+.project-card:hover,
+.team-card:hover {
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.10);
+}
+
+/* Headings */
+
+.main h3,
+.main h4,
+.main h5 {
+    font-weight: 700;
+}
+
+/* Tables */
+
+.table {
+    background: #FFFFFF;
+}
+
+.table thead th {
+    background: #F1F5F9;
+    color: #475569;
+}
+
+/* Form Inputs */
+
+.form-control,
+.form-select {
+    border: 1px solid #DCE3EC;
+    background: #FFFFFF;
+}
+
+/* Buttons */
+
+.btn-primary {
+    background: #2563EB;
+    border-color: #2563EB;
+}
+
+.btn-primary:hover {
+    background: #1D4ED8;
+    border-color: #1D4ED8;
+}
+/* PROJECTS PAGE             */
+/* Background */
+
+body {
+    background: #EEF2F7;
+}
+
+/* Main Area */
+
+.main {
+    margin-left: 240px;
+    padding: 30px;
+}
+
+/* Create Project Card */
+
+.card-box {
+    background: #FFFFFF;
+    border: 1px solid #DCE3EC;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+}
+
+/* Project Cards */
+
+.project-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE3EC;
+    border-left: 4px solid #2563EB;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    transition: box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.10);
+}
+
+.project-card h5 {
+    color: #0F172A;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* Project Status */
+
+.project-status {
+    display: inline-block;
+    background: #EFF6FF;
+    color: #1D4ED8;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Project Buttons */
+
+.project-card .btn {
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .main {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .card-box {
+        padding: 20px;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+}
+/* Project Toast Notifications */
+/* Project Toast Notifications */
+
+#projectToast {
+    background: #FFFFFF;
+    color: #0F172A;
+    border-radius: 12px;
+    border-left: 4px solid #2563EB !important;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.12);
+}
+
+#projectToast .toast-body {
+    padding: 15px 18px;
+    font-size: 14px;
+    font-weight: 500;
+}
+/* Project Progress */
+
+.progress {
+    height: 9px;
+    background: #E2E8F0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: #2563EB;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+
+

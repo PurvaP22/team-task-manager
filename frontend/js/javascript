@@ -1,0 +1,3 @@
+if(role === "MEMBER"){
+    document.getElementById("projectsMenu").style.display = "none";
+}
