@@ -125,17 +125,28 @@ such as VS Code Live Server.
 
 Ensure the frontend API URLs point to the running backend.
 
-## Screenshots
+##Application Screenshots
+### Login Page
+<img width="676" height="709" alt="login" src="https://github.com/user-attachments/assets/925263e0-87e3-4c61-8e71-1a17f160579a" />
+### Admin Dashboard
+<img width="1342" height="718" alt="admin dashboard" src="https://github.com/user-attachments/assets/5ea45447-b456-42ed-a1ce-f8962e8cd99b" />
+###Task Management
+<img width="1336" height="716" alt="task management" src="https://github.com/user-attachments/assets/23ab2341-7ad4-4316-b55a-89670a56a037" />
+###Project Management
+<img width="1344" height="713" alt="project management" src="https://github.com/user-attachments/assets/8cec383c-36c6-470c-ba19-b25b25645836" />
+###Team Management
+<img width="1361" height="714" alt="team management" src="https://github.com/user-attachments/assets/e4a10f70-834d-4df5-b5b7-c61d9c90990b" />
+#### User Dashboard
+<img width="1342" height="691" alt="image" src="https://github.com/user-attachments/assets/6c5b2de6-848e-4a35-9a78-5364db04a380" />
 
-Screenshots of the application will be added soon.
+#### My Tasks
+<img width="1359" height="689" alt="usertasksdb" src="https://github.com/user-attachments/assets/a3253e41-c9ff-45f8-b787-030abe687670" />
 
-Planned screenshots:
+####My Team
+<img width="1351" height="707" alt="user team" src="https://github.com/user-attachments/assets/921f8e1f-47a1-42f8-90ce-a70f0f9a17c6" />
+###Notifications
+<img width="1344" height="715" alt="image" src="https://github.com/user-attachments/assets/c27d3dd5-3e62-49fe-bf9c-f05e1b7eaa40" />
 
-- Login Page
-- Admin Dashboard
-- User Dashboard
-- Task Management
-- Team Members
 
 ## Current Development Status
 
@@ -149,8 +160,6 @@ Some features are being refined, including:
 - UI consistency and responsiveness
 
 ## Future Improvements
-
-- Improved notification system
 - Enhanced task filtering and searching
 - Dashboard analytics
 - Additional automated testing
